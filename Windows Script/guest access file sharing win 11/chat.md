@@ -1,0 +1,1 @@
+Get-SmbClientConfiguration | Select EnableInsecureGuestLogons,RequireSecuritySignature
